@@ -21,7 +21,7 @@ The project uses the [Individual Household Electric Power Consumption Dataset](h
 ## 🏗️ Project Structure
 
 ```
-RoadToML/
+energy_consumption_pyspark/
 ├── data/
 │   ├── raw/                          # Raw data files
 │   │   └── household_power_consumption.txt
@@ -64,7 +64,7 @@ RoadToML/
 1. **Clone the repository**
    ```bash
    git clone <your-repo-url>
-   cd RoadToML
+   cd energy_consumption_pyspark
    ```
 
 2. **Create and activate virtual environment**
